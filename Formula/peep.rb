@@ -1,32 +1,32 @@
 class Peep < Formula
   desc "TLS diagnostic tool — peeps into handshakes and certificate chains"
   homepage "https://peepcli.com/"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/thexsa/peep/releases/download/v#{version}/peep-darwin-arm64"
-      sha256 "1ccbb5244f0d10d501520a2e6710ed624a700820fab7fd50430aa50273a1d742"
+      sha256 "89a112717da7bb567ad5f1d764661a8088cfa6c8f1e6186ec57537f56852c217"
     else
       url "https://github.com/thexsa/peep/releases/download/v#{version}/peep-darwin-amd64"
-      sha256 "5c0941467e16d872d71100843071b33a178741c6fa12e76aeee58b048e52041f"
+      sha256 "12ee5fc71e7004cedee100584e488da62487074ee90059d668c71082429bc73c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/thexsa/peep/releases/download/v#{version}/peep-linux-arm64"
-      sha256 "de80f7f03a2016230abad699f37a8cb5128fd06f80a7dda33191ced8632b901f"
+      sha256 "7b99f7ea86532c6c5e4f4a2013774bf5cc5d595a387bbfea8387c0d876b870c1"
     else
       url "https://github.com/thexsa/peep/releases/download/v#{version}/peep-linux-amd64"
-      sha256 "bceb0b7f47ea02aadaef7ed5b34a2b18b576cd1af88076f782f6cf3b4e8207b2"
+      sha256 "dd7e479a78da83fe9c3d16b27050f948e14c034bbbf2845dd86efa806e4604a6"
     end
   end
 
   resource "manpage" do
-    url "https://github.com/thexsa/peep/releases/download/v1.0.0/peep.1"
-    sha256 "386ed27d31f8f690fb4fe4beca7122c8211833a8f988d4d21969a35d958b821c"
+    url "https://github.com/thexsa/peep/releases/download/v1.1.0/peep.1"
+    sha256 "d627e01fbaaf8247160068d7928e1832c164fbf17d17a19086bca209b3690b6f"
   end
 
   def install
